@@ -1,0 +1,13 @@
+{
+  "Movies": [
+    {
+      "Id": 2,
+      "Title": "29",
+      "Genre": "20",
+      "Duration": 200,
+      "AgeRestriction": 100,
+      "Description": "idk",
+      "Rating": 10
+    }
+  ]
+}

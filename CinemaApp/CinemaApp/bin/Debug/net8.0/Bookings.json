@@ -1,0 +1,17 @@
+{
+  "Bookings": [
+    {
+      "Id": 1,
+      "UserId": 1,
+      "ShowtimeId": 3,
+      "Seats": [
+        "1",
+        "2",
+        "3"
+      ],
+      "TotalPrice": 60,
+      "CreatedAt": "2025-12-04T20:01:48.8478663+04:00",
+      "Status": "Active"
+    }
+  ]
+}
